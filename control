@@ -1,0 +1,8 @@
+Package: id.kutive.chessassistant
+Name: Chess Assistant
+Version: 0.1.0
+Architecture: iphoneos-arm
+Description: Stockfish 18 and Maia chess analysis assistant scaffold.
+Maintainer: Chess Assistant
+Author: Chess Assistant
+Section: Utilities
