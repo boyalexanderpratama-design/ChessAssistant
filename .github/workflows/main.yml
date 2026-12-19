@@ -1,4 +1,3 @@
-
 name: Chess Assistant CI
 
 on:
@@ -18,8 +17,11 @@ jobs:
       - name: Show Swift version
         run: swift --version
 
+      - name: Find Swift package
+        run: |
+          find . -name Package.swift -print
+
       - name: Validate Swift package
         run: |
-          cd ios
           swift package dump-package
           swift test
